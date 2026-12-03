@@ -1,5 +1,5 @@
-"use strict";  // treat all IS code as newer version
-// alert (3 + 3)  // we ae using nodejs, not browser
+"use strict";  // treat all JS code as newer version
+// alert (3 + 3)  // we are using nodejs, not browser
 
 
 console.log(3
@@ -22,7 +22,6 @@ let state;
 // null=> standalone value
 // undefined => value not assigned
 // symbol => unique
-
 // object
 
 console.log(typeof undefined); //undefined
