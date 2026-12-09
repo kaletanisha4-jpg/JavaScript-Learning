@@ -17,20 +17,21 @@
 
 //  ++++++++++++++++++++++ Math +++++++++++++++++++++++++++
 // Math a libraray 
-console.log(Math);
-console.log(Math.abs(-4));  // abs - absolute value - neg gets converted into +ve values
+// console.log(Math);
+// console.log(Math.abs(-4));  // abs - absolute value - neg gets converted into +ve values
 
-console.log(Math.round(4.6))  // for round off
-console.log(Math.ceil(4.2));  // if 4 se greater hua then top wali value hi choose krega ceiling wali 
-console.log(Math.floor(4.2)); //lowest value lega 
+// console.log(Math.round(4.6))  // for round off
+// console.log(Math.ceil(4.2));  // if 4 se greater hua then top wali value hi choose krega ceiling wali 
+// console.log(Math.floor(4.2)); //lowest value lega 
 
-console.log(Math.min(4,3,6,8));
-console.log(Math.max(4,3,6,8));
+// console.log(Math.min(4,3,6,8));
+// console.log(Math.max(4,3,6,8));
 
 const min = 10;
 const max = 20;
-console.log(Math.random()); // value between 0 and 1 
-console.log((Math.random()*10) + 1);  +1 // taki 0 nhi aaye
+console.log(Math.random());
+console.log(Math.random() + 1); // value between 0 and 1 
+console.log((Math.random()*10) + 1);  // +1  taki 0 nhi aaye
 console.log(Math.floor(Math.random() * (max - min + 1))+ min)
 
 
