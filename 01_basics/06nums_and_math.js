@@ -15,7 +15,7 @@
 // console.log(hundreds.toLocaleString());// for american numbering standard
 // console.log(hundreds.toLocaleString('en-IN')); //FOR INdian numbering standards
 
-//  ++++++++++++++++++++++ Maths +++++++++++++++++++++++++++
+//  ++++++++++++++++++++++ Math +++++++++++++++++++++++++++
 // Math a libraray 
 console.log(Math);
 console.log(Math.abs(-4));  // abs - absolute value - neg gets converted into +ve values
