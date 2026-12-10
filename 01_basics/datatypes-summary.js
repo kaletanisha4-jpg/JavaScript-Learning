@@ -11,7 +11,7 @@
 // const anotherId = Symbol('123')
 
 
-// console.log(id === anotherId);
+// console.log(id === anotherId);  //strict equality
 
 // const bigNumber = 34563456345656663333n
 // Non-Primitive(Reference)
