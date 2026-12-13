@@ -9,16 +9,16 @@ console.log(myArr[1]);
 
 // Array methods
 
-// myArr.push(6)
+myArr.push(6)
 // console.log(myArr);
-// myArr.push(7)
+myArr.push(7)
 // console.log(myArr);
-// myArr.pop();
+myArr.pop();
 // console.log(myArr);
 
 myArr.unshift(9);  //not prefered
 // console.log(myArr);
-// myArr.shift() //similar to pop
+myArr.shift() //similar to pop
 // console.log(myArr);
 
 console.log(myArr.includes(9));
