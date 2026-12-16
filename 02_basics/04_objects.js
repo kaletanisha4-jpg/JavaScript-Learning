@@ -60,9 +60,8 @@ users[1].email;
 // console.log(Object.values(tinderUser));
 // console.log(Object.entries(tinderUser));
 
-// console.log(tinderUser.hasOwnProperty('isLoggedIn'));
+console.log(tinderUser.hasOwnProperty('isloggedIn'));
 
-// doubt why is the output false for above code, it should be true
 
 
 //object destructring
@@ -77,8 +76,8 @@ const course = {
 
 const {courseInstructor: instructor} = course //another way to access values
 
-console.log(courseInstructor);
-console.log(instructor);
+// console.log(courseInstructor);
+// console.log(instructor);
 
 
 // const navbar = ({company}) => {  //react

@@ -16,7 +16,7 @@
 // console.log(hundreds.toLocaleString('en-IN')); //FOR INdian numbering standards
 
 //  ++++++++++++++++++++++ Math +++++++++++++++++++++++++++
-// Math a libraray 
+// Math is a libraray 
 // console.log(Math);
 // console.log(Math.abs(-4));  // abs - absolute value - neg gets converted into +ve values
 
@@ -32,7 +32,7 @@ const max = 20;
 console.log(Math.random());
 console.log(Math.random() + 1); // value between 0 and 1 
 console.log((Math.random()*10) + 1);  // +1  taki 0 nhi aaye
-console.log(Math.floor(Math.random() * (max - min + 1))+ min)
+console.log(Math.floor(Math.random() * (max - min + 1))+ min)   //remember this
 
 
 
