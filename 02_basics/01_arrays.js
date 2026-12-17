@@ -16,7 +16,7 @@ myArr.push(7)
 myArr.pop();
 // console.log(myArr);
 
-myArr.unshift(9);  //not prefered
+myArr.unshift(9);  //not prefered - remove element from 1st position
 // console.log(myArr);
 myArr.shift() //similar to pop
 // console.log(myArr);
