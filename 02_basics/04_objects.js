@@ -33,7 +33,7 @@ const obj4 = {4: "e",5: "f"}
 
 
 const obj3 = {...obj1,...obj2}
-console.log(obj3);
+console.log(obj3); 
 
 // when data comes from database
 //many objects are inside array
@@ -69,7 +69,6 @@ const course = {
     coursename: "js in hindi",
     price: "999",
     courseInstructor: "hitesh"
-
 }
 
 // course.courseInstructor
