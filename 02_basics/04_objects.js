@@ -98,3 +98,4 @@ const {courseInstructor: instructor} = course //another way to access values
 ]
 
 
+// aaj mujhe functions padhna haii for suree
