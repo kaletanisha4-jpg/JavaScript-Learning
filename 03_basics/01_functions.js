@@ -36,15 +36,21 @@ addTwoNumbers(3, 4);  //(3,4) - arguments, if no arguments then NaN
 
  const result = addTwoNumbers(3, 5)
 
- console.log("Result: ",result);
+//  console.log("Result: ",result);
 
- function loginUserMessage(username){
-    if(username === undefined){
+
+function loginUserMessage(username){
+    // function loginUserMessage(username = "tanisha") also valid
+    if(username === undefined
+        // if(!username) also same output
+    )
+    {
         console.log("Please enter a username");
         return
     }
     return `${username} just logged in`
  }
 
+//  loginUserMessage("Tanisha")  //isme value return kari but print nhii
 //  console.log(loginUserMessage("tanisha"))
 console.log(loginUserMessage());
